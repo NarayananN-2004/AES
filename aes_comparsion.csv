@@ -1,0 +1,4 @@
+aes_bits,esp32_capture_ms,esp32_encrypt_ms,esp32_heap_free,network_ms,pc_decrypt_ms,encrypted_bytes,original_bytes,overhead_bytes,decrypt_throughput_kbps
+128,5,4,144156,212.6,4.45,11328,11299,29,2477.55
+192,1,9,144132,298.45,4.57,23024,23007,17,4914.3
+256,1,9,144160,306.92,4.59,22864,22846,18,4862.16
